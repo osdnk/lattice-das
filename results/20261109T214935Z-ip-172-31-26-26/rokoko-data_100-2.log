@@ -1,0 +1,35 @@
+ajtai-merkle · data_100 · 128-bit · single-core
+data 100.00 MiB (102400 KB): 32768 × 512 → 32768 × 1024 over F_q → 2048 × 1024 ring elements
+
+ prover                               time │ verifier            time 
+───────────────────────────────────────────┼──────────────────────────
+ encode                           172.8 ms │ decode            7.3 ms 
+ lift                             431.3 ms │ verify paths      7.5 ms 
+ tree                             336.2 ms │ verify proof      5.3 ms 
+ open                               5.1 ms │                          
+ open all                          90.3 ms │                          
+ commit                           360.0 ms │                          
+ prove                              5.22 s │                          
+ encode package                     2.8 ms │                          
+───────────────────────────────────────────┼──────────────────────────
+ total                              6.61 s │ total            20.1 ms 
+ setup (offline)                  475.8 ms │ setup (offline)  22.2 ms 
+ throughput (excl. bandwidth)  15.12 MiB/s │                          
+
+ sizes                                                       
+─────────────────────────────────────────────────────────────
+ package                                         4017.1 KB   
+   root                                             0.3 KB   
+   opening (19 paths)                            3871.7 KB   
+   proof                                          145.1 KB   
+ codeword                                         200.00 MiB 
+ dissemination paths (all columns)                  3.84 MiB 
+─────────────────────────────────────────────────────────────
+ upload   = codeword + root + proof + all paths   203.98 MiB 
+ download = root + proof + opening               4017.1 KB   
+
+full DAS (LeanDA model, upload 200 Mbps, download 50 Mbps, all paths counted, setup excluded)
+T_total = prover total + verifier total + upload / B_up + download / B_down
+ B_up / B_down │ upload │ download │ T_total │ throughput 
+───────────────┼────────┼──────────┼─────────┼────────────
+ 200 / 50 Mbps │ 8.56 s │ 658.2 ms │ 15.85 s │ 6.31 MiB/s 

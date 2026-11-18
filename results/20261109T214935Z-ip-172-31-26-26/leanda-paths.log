@@ -1,0 +1,17 @@
+PQ-DAS all-column opening paths supplement
+100 assembly repetitions per case; 3 warmups; one assembly thread; tree construction and verification excluded.
+Same (ell, format) measurement applies across row counts, blob sizes, WHIR rates, and precompile variants.
+All path size includes one u32 column index per packet. No existing throughput is recalculated.
+| Path format | Columns ell | Digests/path | All path size (KiB) | Open all paths mean (ms) | Path upload at 50 Mbps (s) | Result |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| column-root | 256 | 8 | 65.00 | 0.013451 | 0.010649600 | verified |
+| final-root | 256 | 9 | 73.00 | 0.014858 | 0.011960320 | verified |
+| column-root | 512 | 9 | 146.00 | 0.030257 | 0.023920640 | verified |
+| final-root | 512 | 10 | 162.00 | 0.033159 | 0.026542080 | verified |
+| column-root | 1024 | 10 | 324.00 | 0.067140 | 0.053084160 | verified |
+| final-root | 1024 | 11 | 356.00 | 0.072860 | 0.058327040 | verified |
+| column-root | 2048 | 11 | 712.00 | 0.148044 | 0.116654080 | verified |
+| final-root | 2048 | 12 | 776.00 | 0.158952 | 0.127139840 | verified |
+| column-root | 4096 | 12 | 1552.00 | 0.322060 | 0.254279680 | verified |
+| final-root | 4096 | 13 | 1680.00 | 0.344564 | 0.275251200 | verified |
+Raw measurements saved to /home/ubuntu/ajtai-merkle/results/20261109T214935Z-ip-172-31-26-26/leanda-paths.json

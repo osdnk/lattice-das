@@ -1,0 +1,23 @@
+	Command being timed: "/home/ubuntu/ajtai-merkle/leanda/PQ-DAS/target/release/pq_das --version v3_ext --profile blob-ext-2x-14 --skip-reconstruction"
+	User time (seconds): 21.98
+	System time (seconds): 14.86
+	Percent of CPU this job got: 1392%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:02.64
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 10294436
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 5505473
+	Voluntary context switches: 10925
+	Involuntary context switches: 228
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

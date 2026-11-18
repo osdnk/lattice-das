@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv
+das.code-workspace
+
+# Rust build artifacts
+rs-encode/target/
+
+# C demo build artifacts
+bench_das
+*.o
+check_das
+demo/build_info.h
+demo/build_info.h.tmp

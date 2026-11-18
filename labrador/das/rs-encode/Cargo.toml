@@ -1,0 +1,16 @@
+[package]
+name = "das-encode"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "rlib"]   # cdylib for the C demo; rlib keeps tests
+
+[dependencies]
+incomplete-rexl = { git = "https://github.com/lattice-arguments/rokoko.git",
+                     rev = "d91d3b9203f41fbd2e4115b70795cb3af4d36fa1" }
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1

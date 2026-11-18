@@ -1,0 +1,12 @@
+[package]
+name = "field"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+utils = { path = "../utils", package = "utils" }
+
+paste.workspace = true
+parallel.workspace = true
+rand.workspace = true
+serde.workspace = true

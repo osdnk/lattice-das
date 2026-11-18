@@ -1,0 +1,23 @@
+[package]
+name = "ajtai-merkle"
+version = "0.1.0"
+edition = "2021"
+
+[features]
+default = []
+parallel = ["rokoko/parallel"]
+debug-hardness = ["rokoko/debug-hardness"]
+calibration = ["rokoko/calibration"]
+
+[dependencies]
+rokoko = { git = "https://github.com/lattice-arguments/rokoko.git", rev = "c7c4d9e5d684eee71efac5bc8059fcb94559a9d3" }
+incomplete-rexl = { git = "https://github.com/lattice-arguments/rokoko.git", rev = "c7c4d9e5d684eee71efac5bc8059fcb94559a9d3" }
+mimalloc = "0.1"
+
+[workspace]
+members = ["."]
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1

@@ -1,0 +1,5 @@
+PQ-DAS V3-ext LeanVM demo
+| blob-ext-4x-c32-14 | 1 | 8192 | 327688 | 29 | -58.625 | 0.47 KB | 465.78 KB | 258.86 KB | 0.034s | 0.149s | 4.666s | 0.000s | 0.150s | 0.036s | 0.001s | skipped | 2746486 | 591873 | 917504 | 1860.26 KiB/s | 1062.93 KiB/s | accepted |
+VM cycles: 2746486
+Poseidon16 calls: 591873
+ExtensionOp calls: 917504
