@@ -1,6 +1,6 @@
 # LeanDA
 
-`PQ-DAS/` is an unmodified copy of the LeanDA implementation, [PQ-DAS](https://github.com/LongMeng-Crypto/PQ-DAS) at commit `6491082` of branch `V2/V3-Demo`. It runs multi-threaded, with as many threads as the machine offers.
+A benchmark runner for the LeanDA implementation, [PQ-DAS](https://github.com/LongMeng-Crypto/PQ-DAS). On its first run, `run.sh` clones PQ-DAS at commit `6491082` of branch `V2/V3-Demo` into `PQ-DAS/` and uses it unmodified. It runs multi-threaded, with as many threads as the machine offers.
 
 ## Build and run
 

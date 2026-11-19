@@ -34,7 +34,11 @@ mkdir -p "$out"
 out=$(cd "$out" && pwd)
 
 export PATH="$HOME/.cargo/bin:$PATH"
-[[ -f $here/PQ-DAS/Cargo.toml ]] || { echo "PQ-DAS/ missing next to run.sh" >&2; exit 1; }
+repo=https://github.com/LongMeng-Crypto/PQ-DAS.git rev=64910825ab3f8cf3034f39f3fe10c08f9ad49e44
+if [[ ! -f $here/PQ-DAS/Cargo.toml ]]; then
+    git clone --branch V2/V3-Demo --single-branch "$repo" "$here/PQ-DAS"
+    git -C "$here/PQ-DAS" checkout -q --detach "$rev"
+fi
 
 (cd "$here/PQ-DAS" && cargo build --release -p pq_das)
 bin=$here/PQ-DAS/target/release/pq_das
