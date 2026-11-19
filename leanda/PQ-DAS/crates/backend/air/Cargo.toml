@@ -1,8 +1,0 @@
-[package]
-name = "air"
-version.workspace = true
-edition.workspace = true
-
-[dependencies]
-field = { path = "../field", package = "field" }
-poly = { path = "../poly", package = "poly" }

@@ -6,7 +6,7 @@ This repository is the artifact of the paper. It contains two implementations of
 |---|---|
 | [`rokoko/`](rokoko/) | DAS from an Ajtai–Merkle tree whose well-formedness is proved with the RoKoko SNARK (Rust) |
 | [`labrador/`](labrador/) | DAS from an Ajtai–Merkle tree whose well-formedness is proved with LaBRADOR (C) |
-| [`leanda/`](leanda/) | the LeanDA implementation, unmodified, with a benchmark runner |
+| [`leanda/`](leanda/) | a benchmark runner for the LeanDA implementation |
 | [`results/`](results/) | outputs of the benchmark runs |
 
 Each folder has its own README with build and run instructions.
@@ -15,7 +15,7 @@ Each folder has its own README with build and run instructions.
 
 - Linux on x86-64 with AVX-512. LaBRADOR needs AVX-512 to compile and run, and the RoKoko implementation uses AVX-512 IFMA when the CPU has it.
 - clang and lld, Rust through rustup with a nightly toolchain, Python 3, git, and GNU time (`/usr/bin/time`).
-- Network access on the first build, for the Cargo dependencies.
+- Network access on the first build, for the Cargo dependencies and the LeanDA sources.
 - Memory. The largest configurations peak at about 23 GiB (RoKoko), 27 GiB (LaBRADOR) and 64 GiB (LeanDA profile `blob-ext-4x-c32-32`).
 
 ## Running all benchmarks
